@@ -1,1 +1,1 @@
-Welcome to the Verge-Discord wiki!
+Welcome to the Verge-Discord wiki =]
